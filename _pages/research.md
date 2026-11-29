@@ -53,7 +53,7 @@ Although Americans tend to tolerate violations of specific democratic norms when
 <details style="margin-top: 12px;">
   <summary>Abstract</summary>
   <p>
-Does affective polarization mobilize or demobilize political participation? Existing research generally finds that affective polarization promotes political participation, but this conclusion may obscure heterogeneity in how citizens participate in politics. Using the 2020 American National Election Studies, I employ latent class analysis to identify five distinct repertoires of political participation: Voters, Civic Activists, Donors, All-Round Activists, and Indifferents. Greater affective polarization is associated with higher probabilities of membership in Donors and All-Round Activists, but lower probabilities of membership in Voters and Civic Activists, while showing little relationship with membership in Indifferents. Further analyses reveal that in-party favoritism and out-party animosity play different roles across participation repertoires. These findings challenge a uniformly mobilizing account of affective polarization and demonstrate that understanding its implications for political participation requires attention not only to whether citizens participate, but also to how they participate.
+Does affective polarization mobilize or demobilize voters? Most studies have found that affective polarization promotes political participation. However, by examining political activities separately or aggregating them into a single measure, this conclusion obscures heterogeneity in how citizens participate in politics. This leaves us with a limited understanding of how affective polarization is associated with distinct patterns of participation. Using latent class analysis and data from the 2020 American National Election Studies, I identify five distinct repertoires of political participation: Voters, Community Activists, Donors, Political Activists, and Indifferents. I find that affective polarization is associated with a higher probability of membership in Donors and Political Activists, a lower probability of membership in Voters and Community Activists, and little difference in the probability of membership in Indifferents. Party-based and candidate-based measures of affective polarization yield similar results, although the magnitudes differ. Further analyses reveal that in-party favoritism and out-party animosity play different roles across participation repertoires. These findings challenge a uniformly mobilizing account of affective polarization and demonstrate that understanding its implications for political participation requires attention not only to whether citizens participate but also to how they participate. 
   </p>
 </details>
 
@@ -90,5 +90,5 @@ An enduring yet untested claim in the affective polarization literature is that 
 
 ## Works in Progress
 
-### "The Sound of Politics: The Use of Nonverbal Communication in Campaign Advertising" (Second Author; with Christopher Weber)
+### "The Sound of Politics: The Use of Nonverbal Communication in Campaign Advertising" (Second Author; with Christopher Weber and Nate Chavez)
 
